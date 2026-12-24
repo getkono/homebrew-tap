@@ -7,28 +7,28 @@
 class Wt < Formula
   desc "Single-binary CLI + TUI for managing Git worktrees and their GitHub PRs"
   homepage "https://github.com/getkono/wt"
-  version "1.10.0"
+  version "1.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/getkono/wt/releases/download/v#{version}/wt-aarch64-apple-darwin.tar.gz"
-      sha256 "6736c6e32662cdc45cf91c77f085933a918ed86ffaa3c623bc5b1a66826da5e8"
+      sha256 "7038eca9dd861d8a434961e94f18bf1128c3f2b2c27b1133f23891e12f59e36d"
     end
     on_intel do
       url "https://github.com/getkono/wt/releases/download/v#{version}/wt-x86_64-apple-darwin.tar.gz"
-      sha256 "6b19152be717222b874aa221cd0760cec505cb4c2f05a156377d877a001a6949"
+      sha256 "006bbec797207e42a66711da171685ec19fca1673285c67f196e90a90a941d99"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/getkono/wt/releases/download/v#{version}/wt-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "274fc3c11922503565cd789d622bcc6802c0a00e3d95e9f23b13e5af389ed240"
+      sha256 "e3bdea0ae0754df9b63afa730145461a1fbd577dca9344899be66066150da9b9"
     end
     on_intel do
       url "https://github.com/getkono/wt/releases/download/v#{version}/wt-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "cbb1b56c2242c7232268fdeff178d0880d08bd7c2af1fbe4e80a6b0ea1d44246"
+      sha256 "92beac2cd8328233acec0d155b2c4b5493042383b91bf89fafdba9150a892dff"
     end
   end
 
