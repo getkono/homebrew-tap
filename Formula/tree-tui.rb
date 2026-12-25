@@ -7,28 +7,28 @@
 class TreeTui < Formula
   desc "Interactive terminal UI for visualizing directories: code, size, and git stats"
   homepage "https://github.com/getkono/tree-tui"
-  version "0.3.2"
+  version "0.3.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/getkono/tree-tui/releases/download/v#{version}/tree-tui-aarch64-apple-darwin.tar.gz"
-      sha256 "d0519a013293b39452f3b2467ca9c9f34f85e76f8e0ea57bb245924c8bb04d19"
+      sha256 "a0b759c18e1f643be902717e4333f4c8e0c218bac3b1827d1f19f796e055be5c"
     end
     on_intel do
       url "https://github.com/getkono/tree-tui/releases/download/v#{version}/tree-tui-x86_64-apple-darwin.tar.gz"
-      sha256 "532116301b31bdf21a3d95b293eb2bab3486207163db344e05df2fd86a921829"
+      sha256 "44f0ac3315db874df4111d4dc5448a2d12d83cc1b609e540d103b7b2df313e2d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/getkono/tree-tui/releases/download/v#{version}/tree-tui-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0698305baa0dbcdae6204e60c986321a8b5b955465b37b04f8b2a9f50ce767bb"
+      sha256 "6fe83a3d907e84714f494589e5b8e38fb5a708fbd757c2d5edc0292a1cda951b"
     end
     on_intel do
       url "https://github.com/getkono/tree-tui/releases/download/v#{version}/tree-tui-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "25e52abb0a6dfc958ea305271ae4d8ea74c82585d8a7c84737fc5ba183c847d4"
+      sha256 "b95328475f5c9a44b4bb120d0cbfd5c2c93b87d8d1f031c6be014da8d8aaf845"
     end
   end
 
